@@ -1,0 +1,135 @@
+[
+  {
+    "id": "prod-001",
+    "name": "MacBook Pro 16-inch",
+    "description": "Apple MacBook Pro with M3 Pro chip, 16-inch Liquid Retina XDR display, 18GB unified memory, 512GB SSD storage. Perfect for professional work and creative projects.",
+    "price": 249900,
+    "category": "electronics",
+    "imageUrl": "https://via.placeholder.com/400x300/007ACC/FFFFFF?text=MacBook+Pro",
+    "inStock": true,
+    "createdAt": "2024-01-15T10:00:00.000Z",
+    "updatedAt": "2024-01-15T10:00:00.000Z"
+  },
+  {
+    "id": "prod-002",
+    "name": "iPhone 15 Pro",
+    "description": "iPhone 15 Pro with titanium design, A17 Pro chip, advanced camera system with 5x telephoto zoom, and USB-C connectivity.",
+    "price": 99900,
+    "category": "electronics",
+    "imageUrl": "https://via.placeholder.com/400x300/007ACC/FFFFFF?text=iPhone+15+Pro",
+    "inStock": true,
+    "createdAt": "2024-01-15T10:05:00.000Z",
+    "updatedAt": "2024-01-15T10:05:00.000Z"
+  },
+  {
+    "id": "prod-003",
+    "name": "Sony WH-1000XM5 Headphones",
+    "description": "Industry-leading noise canceling wireless headphones with 30-hour battery life, crystal clear hands-free calling, and premium comfort.",
+    "price": 39999,
+    "category": "electronics",
+    "imageUrl": "https://via.placeholder.com/400x300/007ACC/FFFFFF?text=Sony+Headphones",
+    "inStock": true,
+    "createdAt": "2024-01-15T10:10:00.000Z",
+    "updatedAt": "2024-01-15T10:10:00.000Z"
+  },
+  {
+    "id": "prod-004",
+    "name": "Samsung 65\" QLED 4K TV",
+    "description": "65-inch QLED 4K Smart TV with Quantum HDR, Object Tracking Sound+, and built-in streaming apps for the ultimate viewing experience.",
+    "price": 149999,
+    "category": "electronics",
+    "imageUrl": "https://via.placeholder.com/400x300/007ACC/FFFFFF?text=Samsung+TV",
+    "inStock": true,
+    "createdAt": "2024-01-15T10:15:00.000Z",
+    "updatedAt": "2024-01-15T10:15:00.000Z"
+  },
+  {
+    "id": "prod-005",
+    "name": "Classic Denim Jacket",
+    "description": "Timeless denim jacket made from premium cotton denim. Features classic button closure, chest pockets, and a comfortable regular fit.",
+    "price": 8999,
+    "category": "clothing",
+    "imageUrl": "https://via.placeholder.com/400x300/4A90E2/FFFFFF?text=Denim+Jacket",
+    "inStock": true,
+    "createdAt": "2024-01-15T10:20:00.000Z",
+    "updatedAt": "2024-01-15T10:20:00.000Z"
+  },
+  {
+ 
+   "id": "prod-006",
+    "name": "Cotton Crew Neck T-Shirt",
+    "description": "Soft and comfortable 100% cotton crew neck t-shirt. Available in multiple colors with a relaxed fit perfect for everyday wear.",
+    "price": 2499,
+    "category": "clothing",
+    "imageUrl": "https://via.placeholder.com/400x300/4A90E2/FFFFFF?text=Cotton+T-Shirt",
+    "inStock": true,
+    "createdAt": "2024-01-15T10:25:00.000Z",
+    "updatedAt": "2024-01-15T10:25:00.000Z"
+  },
+  {
+    "id": "prod-007",
+    "name": "Slim Fit Chinos",
+    "description": "Modern slim-fit chino pants made from stretch cotton twill. Features a clean, tailored look suitable for both casual and business casual occasions.",
+    "price": 5999,
+    "category": "clothing",
+    "imageUrl": "https://via.placeholder.com/400x300/4A90E2/FFFFFF?text=Chino+Pants",
+    "inStock": true,
+    "createdAt": "2024-01-15T10:30:00.000Z",
+    "updatedAt": "2024-01-15T10:30:00.000Z"
+  },
+  {
+    "id": "prod-008",
+    "name": "Wool Blend Sweater",
+    "description": "Cozy wool blend pullover sweater with ribbed cuffs and hem. Perfect for layering during cooler weather with a classic fit.",
+    "price": 7999,
+    "category": "clothing",
+    "imageUrl": "https://via.placeholder.com/400x300/4A90E2/FFFFFF?text=Wool+Sweater",
+    "inStock": true,
+    "createdAt": "2024-01-15T10:35:00.000Z",
+    "updatedAt": "2024-01-15T10:35:00.000Z"
+  },
+  {
+    "id": "prod-009",
+    "name": "The Great Gatsby",
+    "description": "F. Scott Fitzgerald's masterpiece about the Jazz Age. A classic American novel exploring themes of wealth, love, and the American Dream.",
+    "price": 1299,
+    "category": "books",
+    "imageUrl": "https://via.placeholder.com/400x300/50C878/FFFFFF?text=Great+Gatsby",
+    "inStock": true,
+    "createdAt": "2024-01-15T10:40:00.000Z",
+    "updatedAt": "2024-01-15T10:40:00.000Z"
+  },
+  {
+    "id": "prod-010",
+    "name": "Clean Code",
+    "description": "Robert C. Martin's essential guide to writing clean, maintainable code. A must-read for software developers looking to improve their craft.",
+    "price": 3999,
+    "category": "books",
+    "imageUrl": "https://via.placeholder.com/400x300/50C878/FFFFFF?text=Clean+Code",
+    "inStock": true,
+    "createdAt": "2024-01-15T10:45:00.000Z",
+    "updatedAt": "2024-01-15T10:45:00.000Z"
+  },
+  {
+    "id": "prod-011",
+    "name": "Atomic Habits",
+    "description": "James Clear's practical guide to building good habits and breaking bad ones. Learn how tiny changes can lead to remarkable results.",
+    "price": 1799,
+    "category": "books",
+    "imageUrl": "https://via.placeholder.com/400x300/50C878/FFFFFF?text=Atomic+Habits",
+    "inStock": true,
+    "createdAt": "2024-01-15T10:50:00.000Z",
+    "updatedAt": "2024-01-15T10:50:00.000Z"
+  },
+  {
+    "id": "prod-012",
+    "name": "Dune",
+    "description": "Frank Herbert's epic science fiction masterpiece set on the desert planet Arrakis. A complex tale of politics, religion, and ecology.",
+    "price": 1599,
+    "category": "books",
+    "imageUrl": "https://via.placeholder.com/400x300/50C878/FFFFFF?text=Dune",
+    "inStock": true,
+    "createdAt": "2024-01-15T10:55:00.000Z",
+    "updatedAt": "2024-01-15T10:55:00.000Z"
+  }
+]
